@@ -1,5 +1,5 @@
 Welcome to the Plugins wiki!
 
-Here is an example on how to integrate the VR Tracker system to an existing project
+You will be able to find here the VR Tracker plugin for the different plateforms such as unity
 
 
