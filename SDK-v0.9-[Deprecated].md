@@ -45,3 +45,5 @@ In our case, you will need to add the script to the *Player GameObject* and the 
 ![Register the player prefab](images/PlayerPrefabNetworkManager.PNG)
 On the Spawn Info, select the player prefab that you have created as the Player Prefab. It will generate the different player avatar based on this prefab when connected.
 Now you can try the game with the new user prefab that you’ve created 😊.
+
+You should now be good to go to use our system with this version of the plugin, enjoy!
