@@ -49,6 +49,7 @@ For each tag you want to assign to a user, you will need a corresponding VR Trac
 ## 5. The Player prefab
 
 Inside the Prefabs folder is an example prefab so that you can see what the different important elements are when using UNET. ([Unity Player Prefab](https://unity3d.com/learn/tutorials/topics/multiplayer-networking/setting-player-prefab?playlist=29690))
+
 ![prefab example](images/v1.0/PlayerPrefabTemp.PNG)
 
 You can see the different sections here that are important for Unity3D’s UNET.  
@@ -58,9 +59,9 @@ You can directly use this prefab to test it with your own scene or create your o
 * [Network Transform](https://docs.unity3d.com/ScriptReference/Networking.NetworkTransform.html), that will help network the player position across the network
 * [*A Network Transform Child*](https://docs.unity3d.com/Manual/class-NetworkTransformChild.html), if you use 2 tags or more, you will need one for each gameObject that will be moved with the tag
 
+![getting tag data for a user](images/v1.0/InspectorPlayerPrefab.PNG)
 For the child object, you will need:
-* For each object that you want to be tracked, you will need to add the **VR Tracker Follow Tag script**
-![getting tag data for a user](images/v1.0/InspectorPlayerPrefab.PNG). In our case, you will need to add the script to the *Player GameObject* and the *Controller GameObject*. You will have to choose, which corresponding tag it will update from, in the case of the camera, choose the Head TagType. You can also choose, which coordinate you want to update.
+* For each object that you want to be tracked, you will need to add the **VR Tracker Follow Tag script**. In our case, you will need to add the script to the *Player GameObject* and the *Controller GameObject*. You will have to choose, which corresponding tag it will update from, in the case of the camera, choose the Head TagType. You can also choose, which coordinate you want to update.
 * The *Enable On Load script*, this script will enable the player camera when the scene will be loaded.
 * **The VR Tracker Headset Rotation**, **This is only for the Tags V2**, this will correct the rotation offset that you will have when you start the game, enabling all the player to have the same absolute orientation.
 
