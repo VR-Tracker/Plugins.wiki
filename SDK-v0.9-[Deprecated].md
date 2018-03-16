@@ -13,3 +13,4 @@ The VR Tracker folder contains the different sub-folders:
 
 ### The IntroAssignation Scene
 In the Scenes sub-folder, we have one scene called IntroAssignation.  This contains the tag association routine and is one that needs to be used first before any other scene.
+![IntroSceneExample](/images/IntroSceneExample)
