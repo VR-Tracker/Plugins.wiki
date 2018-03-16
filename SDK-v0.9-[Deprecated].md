@@ -26,19 +26,24 @@ After adding you own scene in the Build Settings, add it as the Online Scene in 
 ## 4. The Player prefab
 
 Inside the Prefabs folder is an example prefab so that you can see what the different important elements are when using UNET. ([Unity Player Prefab](https://unity3d.com/learn/tutorials/topics/multiplayer-networking/setting-player-prefab?playlist=29690))
-![SceneAdded](images/prefab1.PNG)
+![prefab example](images/prefab1.PNG)
 
 You can see the different sections here that are important for Unity3D’s UNET.  
-![SceneAdded](images/prefab2.PNG)
+![prefab hierarchy](images/prefab2.PNG)
 You can directly use this prefab to test it with your own scene or create your own player prefab. For that take your player and add on it the following components:
 * [**A Network Identity**](https://docs.unity3d.com/ScriptReference/Networking.NetworkIdentity.html), for a player, the Local Player Authority should be checked
 * [Network Transform](https://docs.unity3d.com/ScriptReference/Networking.NetworkTransform.html), that will help network the player position across the network
 * [*A Network Transform Child*](https://docs.unity3d.com/Manual/class-NetworkTransformChild.html), if you use 2 tags or more, you will need one for each gameObject that will be moved with the tag
 
 For each physical object that you want to be tracked, you will need to add the VR Tracker Tag script
-![SceneAdded](images/AddingVRTrackerTag.PNG)
+![Adding a tag to a user](images/AddingVRTrackerTag.PNG)
 
 In our case, you will need to add the script to the *Player GameObject* and the *Gun GameObject*.  Don’t forget to add the camera to the player component. And on the game object that will contain the camera, add the *Enable On Load script*, this script will enable the player camera when the scene will be loaded.
 
+## 6. Register the Player Prefab
 
+![Register the player prefab](images/PlayerPrefabNetworkManager.PNG)
+On the Spawn Info, select the player prefab that you have created as the Player Prefab. It will generate the different player avatar based on this prefab when connected.
+Now you can try the game with the new user prefab that you’ve created 😊.
 
+You should now be good to go to use our system with this version of the plugin, enjoy!
