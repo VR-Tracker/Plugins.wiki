@@ -39,7 +39,6 @@ You will find 3 different scripts on this Game Object:
 After adding you own scene in the Build Settings, add it as the Online Scene in the Network Manager of the VRTracker GameObject, replacing the sample name of “*Test*” as used in this example.  This will the be the scene that is loaded  after the tag assignment stage has completed.
 
 ## 4. Retrieve the position and orientation for a tag
-
 ### VR Tracker Tag Script
 For each tag you want to assign to a user, you will need a corresponding VR Tracker Tag Script:
 1. To hold this script, create a child Object for each script on the VR Tracker Tag Object, that will help you retrieve the easily the information across different scene. 
@@ -47,7 +46,6 @@ For each tag you want to assign to a user, you will need a corresponding VR Trac
 1. If you have a Tag version 1, you will need to activated the orientation, check *Orientation Enabled" if you want to retrieve the orientation information from the tag.
 
 ## 5. The Player prefab
-
 Inside the Prefabs folder is an example prefab so that you can see what the different important elements are when using UNET. ([Unity Player Prefab](https://unity3d.com/learn/tutorials/topics/multiplayer-networking/setting-player-prefab?playlist=29690))
 
 ![prefab example](images/v1.0/PlayerPrefabTemp.PNG)
@@ -60,6 +58,7 @@ You can directly use this prefab to test it with your own scene or create your o
 * [*A Network Transform Child*](https://docs.unity3d.com/Manual/class-NetworkTransformChild.html), if you use 2 tags or more, you will need one for each gameObject that will be moved with the tag
 
 For the child object, you will need:
+
 ![getting tag data for a user](images/v1.0/InspectorPlayerPrefab.PNG)
 
 * For each object that you want to be tracked, you will need to add the **VR Tracker Follow Tag script**. In our case, you will need to add the script to the *Player GameObject* and the *Controller GameObject*. You will have to choose, which corresponding tag it will update from, in the case of the camera, choose the Head TagType. You can also choose, which coordinate you want to update.
